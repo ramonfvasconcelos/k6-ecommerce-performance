@@ -1,0 +1,62 @@
+[
+  {
+    "q": "notebook",
+    "category": "Electronics",
+    "minPrice": 100,
+    "maxPrice": 5000
+  },
+  {
+    "q": "smartphone",
+    "category": "Computers",
+    "minPrice": 100,
+    "maxPrice": 3000
+  },
+  {
+    "q": "headphone",
+    "category": "Smartphones",
+    "minPrice": 50,
+    "maxPrice": 4000
+  },
+  {
+    "q": "keyboard",
+    "category": "Gaming",
+    "minPrice": 100,
+    "maxPrice": 4000
+  },
+  {
+    "q": "monitor",
+    "category": "Books",
+    "minPrice": 200,
+    "maxPrice": 5500
+  },
+  {
+    "q": "livro",
+    "category": "Home",
+    "minPrice": 40,
+    "maxPrice": 3500
+  },
+  {
+    "q": "cadeira",
+    "category": "Sports",
+    "minPrice": 300,
+    "maxPrice": 5000
+  },
+  {
+    "q": "camera",
+    "category": "Audio",
+    "minPrice": 100,
+    "maxPrice": 5600
+  },
+  {
+    "q": "smart tv",
+    "category": "Kitchen",
+    "minPrice": 500,
+    "maxPrice": 5600
+  },
+  {
+    "q": "shoes",
+    "category": "Fashion",
+    "minPrice": 50,
+    "maxPrice": 3000
+  }
+]

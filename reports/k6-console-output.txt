@@ -1,0 +1,978 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: test/k6/tests/ecommerce-load.test.js
+ web dashboard:
+        output: csv (/tmp/raw.csv)
+
+     scenarios: (100.00%) 2 scenarios, 190 max VUs, 3m30s max duration (incl. graceful stop):
+              * compras_checkout: 5.00 iterations/s for 3m0s (maxVUs: 20-150, exec: checkout, gracefulStop: 30s)
+              * navegacao_catalogo: Up to 40 looping VUs for 3m0s over 3 stages (gracefulRampDown: 10s, exec: browseCatalog, gracefulStop: 30s)
+
+time="2026-12-13T19:52:17-03:00" level=info msg="[setup] categoria 51 e 10 produtos criados: 5001, 5002, 5003, 5004, 5005, 5006, 5007, 5008, 5009, 5010" source=console
+
+running (0m00.9s), 006/060 VUs, 0 complete and 0 interrupted iterations
+compras_checkout     [   0% ] 005/020 VUs  0m00.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   0% ] 01/40 VUs    0m00.9s/3m00.0s
+
+running (0m01.9s), 012/060 VUs, 0 complete and 0 interrupted iterations
+compras_checkout     [   1% ] 010/020 VUs  0m01.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   1% ] 02/40 VUs    0m01.9s/3m00.0s
+
+running (0m02.9s), 018/060 VUs, 0 complete and 0 interrupted iterations
+compras_checkout     [   2% ] 015/020 VUs  0m02.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   2% ] 03/40 VUs    0m02.9s/3m00.0s
+
+running (0m03.9s), 025/060 VUs, 0 complete and 0 interrupted iterations
+compras_checkout     [   2% ] 020/020 VUs  0m03.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   2% ] 05/40 VUs    0m03.9s/3m00.0s
+
+running (0m04.9s), 025/061 VUs, 5 complete and 0 interrupted iterations
+compras_checkout     [   3% ] 019/021 VUs  0m04.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   3% ] 06/40 VUs    0m04.9s/3m00.0s
+
+running (0m05.9s), 027/061 VUs, 9 complete and 0 interrupted iterations
+compras_checkout     [   3% ] 020/021 VUs  0m05.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   3% ] 07/40 VUs    0m05.9s/3m00.0s
+
+running (0m06.9s), 029/061 VUs, 14 complete and 0 interrupted iterations
+compras_checkout     [   4% ] 020/021 VUs  0m06.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   4% ] 09/40 VUs    0m06.9s/3m00.0s
+
+running (0m07.9s), 031/062 VUs, 20 complete and 0 interrupted iterations
+compras_checkout     [   4% ] 021/022 VUs  0m07.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   4% ] 10/40 VUs    0m07.9s/3m00.0s
+
+running (0m08.9s), 029/062 VUs, 29 complete and 0 interrupted iterations
+compras_checkout     [   5% ] 018/022 VUs  0m08.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   5% ] 11/40 VUs    0m08.9s/3m00.0s
+
+running (0m09.9s), 032/062 VUs, 33 complete and 0 interrupted iterations
+compras_checkout     [   5% ] 019/022 VUs  0m09.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   5% ] 13/40 VUs    0m09.9s/3m00.0s
+
+running (0m10.9s), 034/062 VUs, 38 complete and 0 interrupted iterations
+compras_checkout     [   6% ] 020/022 VUs  0m10.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   6% ] 14/40 VUs    0m10.9s/3m00.0s
+
+running (0m11.9s), 035/062 VUs, 43 complete and 0 interrupted iterations
+compras_checkout     [   7% ] 020/022 VUs  0m11.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   7% ] 15/40 VUs    0m11.9s/3m00.0s
+
+running (0m12.9s), 038/063 VUs, 50 complete and 0 interrupted iterations
+compras_checkout     [   7% ] 021/023 VUs  0m12.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   7% ] 17/40 VUs    0m12.9s/3m00.0s
+
+running (0m13.9s), 038/063 VUs, 60 complete and 0 interrupted iterations
+compras_checkout     [   8% ] 020/023 VUs  0m13.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   8% ] 18/40 VUs    0m13.9s/3m00.0s
+
+running (0m14.9s), 039/063 VUs, 66 complete and 0 interrupted iterations
+compras_checkout     [   8% ] 020/023 VUs  0m14.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   8% ] 19/40 VUs    0m14.9s/3m00.0s
+
+running (0m15.9s), 042/063 VUs, 73 complete and 0 interrupted iterations
+compras_checkout     [   9% ] 021/023 VUs  0m15.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   9% ] 21/40 VUs    0m15.9s/3m00.0s
+
+running (0m16.9s), 042/063 VUs, 80 complete and 0 interrupted iterations
+compras_checkout     [   9% ] 020/023 VUs  0m16.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [   9% ] 22/40 VUs    0m16.9s/3m00.0s
+
+running (0m17.9s), 041/063 VUs, 89 complete and 0 interrupted iterations
+compras_checkout     [  10% ] 018/023 VUs  0m17.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  10% ] 23/40 VUs    0m17.9s/3m00.0s
+
+running (0m18.9s), 045/063 VUs, 97 complete and 0 interrupted iterations
+compras_checkout     [  10% ] 020/023 VUs  0m18.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  10% ] 25/40 VUs    0m18.9s/3m00.0s
+
+running (0m19.9s), 046/063 VUs, 107 complete and 0 interrupted iterations
+compras_checkout     [  11% ] 020/023 VUs  0m19.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  11% ] 26/40 VUs    0m19.9s/3m00.0s
+
+running (0m20.9s), 050/063 VUs, 110 complete and 0 interrupted iterations
+compras_checkout     [  12% ] 023/023 VUs  0m20.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  12% ] 27/40 VUs    0m20.9s/3m00.0s
+
+running (0m21.9s), 049/063 VUs, 121 complete and 0 interrupted iterations
+compras_checkout     [  12% ] 020/023 VUs  0m21.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  12% ] 29/40 VUs    0m21.9s/3m00.0s
+
+running (0m22.9s), 049/063 VUs, 131 complete and 0 interrupted iterations
+compras_checkout     [  13% ] 019/023 VUs  0m22.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  13% ] 30/40 VUs    0m22.9s/3m00.0s
+
+running (0m23.9s), 052/063 VUs, 135 complete and 0 interrupted iterations
+compras_checkout     [  13% ] 021/023 VUs  0m23.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  13% ] 31/40 VUs    0m23.9s/3m00.0s
+
+running (0m24.9s), 055/064 VUs, 141 complete and 0 interrupted iterations
+compras_checkout     [  14% ] 022/024 VUs  0m24.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  14% ] 33/40 VUs    0m24.9s/3m00.0s
+
+running (0m25.9s), 053/064 VUs, 152 complete and 0 interrupted iterations
+compras_checkout     [  14% ] 019/024 VUs  0m25.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  14% ] 34/40 VUs    0m25.9s/3m00.0s
+
+running (0m26.9s), 054/064 VUs, 160 complete and 0 interrupted iterations
+compras_checkout     [  15% ] 019/024 VUs  0m26.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  15% ] 35/40 VUs    0m26.9s/3m00.0s
+
+running (0m27.9s), 055/064 VUs, 174 complete and 0 interrupted iterations
+compras_checkout     [  15% ] 018/024 VUs  0m27.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  15% ] 37/40 VUs    0m27.9s/3m00.0s
+
+running (0m28.9s), 059/064 VUs, 184 complete and 0 interrupted iterations
+compras_checkout     [  16% ] 021/024 VUs  0m28.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  16% ] 38/40 VUs    0m28.9s/3m00.0s
+
+running (0m29.9s), 058/064 VUs, 192 complete and 0 interrupted iterations
+compras_checkout     [  17% ] 019/024 VUs  0m29.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  17% ] 39/40 VUs    0m29.9s/3m00.0s
+
+running (0m30.9s), 062/064 VUs, 196 complete and 0 interrupted iterations
+compras_checkout     [  17% ] 022/024 VUs  0m30.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  17% ] 40/40 VUs    0m30.9s/3m00.0s
+
+running (0m31.9s), 060/064 VUs, 210 complete and 0 interrupted iterations
+compras_checkout     [  18% ] 020/024 VUs  0m31.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  18% ] 40/40 VUs    0m31.9s/3m00.0s
+
+running (0m32.9s), 060/064 VUs, 218 complete and 0 interrupted iterations
+compras_checkout     [  18% ] 020/024 VUs  0m32.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  18% ] 40/40 VUs    0m32.9s/3m00.0s
+
+running (0m33.9s), 058/064 VUs, 229 complete and 0 interrupted iterations
+compras_checkout     [  19% ] 018/024 VUs  0m33.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  19% ] 40/40 VUs    0m33.9s/3m00.0s
+
+running (0m34.9s), 060/064 VUs, 236 complete and 0 interrupted iterations
+compras_checkout     [  19% ] 020/024 VUs  0m34.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  19% ] 40/40 VUs    0m34.9s/3m00.0s
+
+running (0m35.9s), 062/064 VUs, 243 complete and 0 interrupted iterations
+compras_checkout     [  20% ] 022/024 VUs  0m35.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  20% ] 40/40 VUs    0m35.9s/3m00.0s
+
+running (0m36.9s), 061/064 VUs, 260 complete and 0 interrupted iterations
+compras_checkout     [  20% ] 021/024 VUs  0m36.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  20% ] 40/40 VUs    0m36.9s/3m00.0s
+
+running (0m37.9s), 061/064 VUs, 271 complete and 0 interrupted iterations
+compras_checkout     [  21% ] 021/024 VUs  0m37.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  21% ] 40/40 VUs    0m37.9s/3m00.0s
+
+running (0m38.9s), 061/064 VUs, 276 complete and 0 interrupted iterations
+compras_checkout     [  22% ] 021/024 VUs  0m38.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  22% ] 40/40 VUs    0m38.9s/3m00.0s
+
+running (0m39.9s), 060/064 VUs, 288 complete and 0 interrupted iterations
+compras_checkout     [  22% ] 020/024 VUs  0m39.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  22% ] 40/40 VUs    0m39.9s/3m00.0s
+
+running (0m40.9s), 060/064 VUs, 299 complete and 0 interrupted iterations
+compras_checkout     [  23% ] 020/024 VUs  0m40.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  23% ] 40/40 VUs    0m40.9s/3m00.0s
+
+running (0m41.9s), 060/064 VUs, 305 complete and 0 interrupted iterations
+compras_checkout     [  23% ] 020/024 VUs  0m41.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  23% ] 40/40 VUs    0m41.9s/3m00.0s
+
+running (0m42.9s), 062/064 VUs, 310 complete and 0 interrupted iterations
+compras_checkout     [  24% ] 022/024 VUs  0m42.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  24% ] 40/40 VUs    0m42.9s/3m00.0s
+
+running (0m43.9s), 063/064 VUs, 326 complete and 0 interrupted iterations
+compras_checkout     [  24% ] 023/024 VUs  0m43.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  24% ] 40/40 VUs    0m43.9s/3m00.0s
+
+running (0m44.9s), 060/064 VUs, 342 complete and 0 interrupted iterations
+compras_checkout     [  25% ] 020/024 VUs  0m44.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  25% ] 40/40 VUs    0m44.9s/3m00.0s
+
+running (0m45.9s), 061/064 VUs, 347 complete and 0 interrupted iterations
+compras_checkout     [  25% ] 021/024 VUs  0m45.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  25% ] 40/40 VUs    0m45.9s/3m00.0s
+
+running (0m46.9s), 059/064 VUs, 362 complete and 0 interrupted iterations
+compras_checkout     [  26% ] 019/024 VUs  0m46.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  26% ] 40/40 VUs    0m46.9s/3m00.0s
+
+running (0m47.9s), 059/064 VUs, 372 complete and 0 interrupted iterations
+compras_checkout     [  27% ] 019/024 VUs  0m47.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  27% ] 40/40 VUs    0m47.9s/3m00.0s
+
+running (0m48.9s), 060/064 VUs, 378 complete and 0 interrupted iterations
+compras_checkout     [  27% ] 020/024 VUs  0m48.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  27% ] 40/40 VUs    0m48.9s/3m00.0s
+
+running (0m49.9s), 061/064 VUs, 386 complete and 0 interrupted iterations
+compras_checkout     [  28% ] 021/024 VUs  0m49.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  28% ] 40/40 VUs    0m49.9s/3m00.0s
+
+running (0m50.9s), 061/065 VUs, 401 complete and 0 interrupted iterations
+compras_checkout     [  28% ] 021/025 VUs  0m50.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  28% ] 40/40 VUs    0m50.9s/3m00.0s
+
+running (0m51.9s), 061/065 VUs, 407 complete and 0 interrupted iterations
+compras_checkout     [  29% ] 021/025 VUs  0m51.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  29% ] 40/40 VUs    0m51.9s/3m00.0s
+
+running (0m52.9s), 062/065 VUs, 414 complete and 0 interrupted iterations
+compras_checkout     [  29% ] 022/025 VUs  0m52.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  29% ] 40/40 VUs    0m52.9s/3m00.0s
+
+running (0m53.9s), 060/065 VUs, 432 complete and 0 interrupted iterations
+compras_checkout     [  30% ] 020/025 VUs  0m53.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  30% ] 40/40 VUs    0m53.9s/3m00.0s
+
+running (0m54.9s), 058/065 VUs, 441 complete and 0 interrupted iterations
+compras_checkout     [  30% ] 018/025 VUs  0m54.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  30% ] 40/40 VUs    0m54.9s/3m00.0s
+
+running (0m55.9s), 060/065 VUs, 449 complete and 0 interrupted iterations
+compras_checkout     [  31% ] 020/025 VUs  0m55.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  31% ] 40/40 VUs    0m55.9s/3m00.0s
+
+running (0m56.9s), 060/065 VUs, 460 complete and 0 interrupted iterations
+compras_checkout     [  32% ] 020/025 VUs  0m56.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  32% ] 40/40 VUs    0m56.9s/3m00.0s
+
+running (0m57.9s), 059/065 VUs, 468 complete and 0 interrupted iterations
+compras_checkout     [  32% ] 019/025 VUs  0m57.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  32% ] 40/40 VUs    0m57.9s/3m00.0s
+
+running (0m58.9s), 060/065 VUs, 474 complete and 0 interrupted iterations
+compras_checkout     [  33% ] 020/025 VUs  0m58.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  33% ] 40/40 VUs    0m58.9s/3m00.0s
+
+running (0m59.9s), 062/065 VUs, 486 complete and 0 interrupted iterations
+compras_checkout     [  33% ] 022/025 VUs  0m59.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  33% ] 40/40 VUs    0m59.9s/3m00.0s
+
+running (1m00.9s), 062/065 VUs, 494 complete and 0 interrupted iterations
+compras_checkout     [  34% ] 022/025 VUs  1m00.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  34% ] 40/40 VUs    1m00.9s/3m00.0s
+
+running (1m01.9s), 062/065 VUs, 503 complete and 0 interrupted iterations
+compras_checkout     [  34% ] 022/025 VUs  1m01.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  34% ] 40/40 VUs    1m01.9s/3m00.0s
+
+running (1m02.9s), 060/065 VUs, 520 complete and 0 interrupted iterations
+compras_checkout     [  35% ] 020/025 VUs  1m02.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  35% ] 40/40 VUs    1m02.9s/3m00.0s
+
+running (1m03.9s), 057/065 VUs, 531 complete and 0 interrupted iterations
+compras_checkout     [  35% ] 017/025 VUs  1m03.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  35% ] 40/40 VUs    1m03.9s/3m00.0s
+
+running (1m04.9s), 061/065 VUs, 538 complete and 0 interrupted iterations
+compras_checkout     [  36% ] 021/025 VUs  1m04.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  36% ] 40/40 VUs    1m04.9s/3m00.0s
+
+running (1m05.9s), 056/065 VUs, 553 complete and 0 interrupted iterations
+compras_checkout     [  37% ] 016/025 VUs  1m05.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  37% ] 40/40 VUs    1m05.9s/3m00.0s
+
+running (1m06.9s), 059/065 VUs, 555 complete and 0 interrupted iterations
+compras_checkout     [  37% ] 019/025 VUs  1m06.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  37% ] 40/40 VUs    1m06.9s/3m00.0s
+
+running (1m07.9s), 061/065 VUs, 563 complete and 0 interrupted iterations
+compras_checkout     [  38% ] 021/025 VUs  1m07.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  38% ] 40/40 VUs    1m07.9s/3m00.0s
+
+running (1m08.9s), 059/065 VUs, 580 complete and 0 interrupted iterations
+compras_checkout     [  38% ] 019/025 VUs  1m08.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  38% ] 40/40 VUs    1m08.9s/3m00.0s
+
+running (1m09.9s), 062/065 VUs, 586 complete and 0 interrupted iterations
+compras_checkout     [  39% ] 022/025 VUs  1m09.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  39% ] 40/40 VUs    1m09.9s/3m00.0s
+
+running (1m10.9s), 061/065 VUs, 594 complete and 0 interrupted iterations
+compras_checkout     [  39% ] 021/025 VUs  1m10.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  39% ] 40/40 VUs    1m10.9s/3m00.0s
+
+running (1m11.9s), 060/065 VUs, 613 complete and 0 interrupted iterations
+compras_checkout     [  40% ] 020/025 VUs  1m11.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  40% ] 40/40 VUs    1m11.9s/3m00.0s
+
+running (1m12.9s), 058/065 VUs, 624 complete and 0 interrupted iterations
+compras_checkout     [  40% ] 018/025 VUs  1m12.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  40% ] 40/40 VUs    1m12.9s/3m00.0s
+
+running (1m13.9s), 061/065 VUs, 627 complete and 0 interrupted iterations
+compras_checkout     [  41% ] 021/025 VUs  1m13.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  41% ] 40/40 VUs    1m13.9s/3m00.0s
+
+running (1m14.9s), 061/065 VUs, 636 complete and 0 interrupted iterations
+compras_checkout     [  42% ] 021/025 VUs  1m14.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  42% ] 40/40 VUs    1m14.9s/3m00.0s
+
+running (1m15.9s), 060/065 VUs, 650 complete and 0 interrupted iterations
+compras_checkout     [  42% ] 020/025 VUs  1m15.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  42% ] 40/40 VUs    1m15.9s/3m00.0s
+
+running (1m16.9s), 060/065 VUs, 655 complete and 0 interrupted iterations
+compras_checkout     [  43% ] 020/025 VUs  1m16.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  43% ] 40/40 VUs    1m16.9s/3m00.0s
+
+running (1m17.9s), 062/065 VUs, 664 complete and 0 interrupted iterations
+compras_checkout     [  43% ] 022/025 VUs  1m17.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  43% ] 40/40 VUs    1m17.9s/3m00.0s
+
+running (1m18.9s), 061/065 VUs, 681 complete and 0 interrupted iterations
+compras_checkout     [  44% ] 021/025 VUs  1m18.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  44% ] 40/40 VUs    1m18.9s/3m00.0s
+
+running (1m19.9s), 062/065 VUs, 686 complete and 0 interrupted iterations
+compras_checkout     [  44% ] 022/025 VUs  1m19.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  44% ] 40/40 VUs    1m19.9s/3m00.0s
+
+running (1m20.9s), 059/065 VUs, 701 complete and 0 interrupted iterations
+compras_checkout     [  45% ] 019/025 VUs  1m20.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  45% ] 40/40 VUs    1m20.9s/3m00.0s
+
+running (1m21.9s), 059/065 VUs, 712 complete and 0 interrupted iterations
+compras_checkout     [  45% ] 019/025 VUs  1m21.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  45% ] 40/40 VUs    1m21.9s/3m00.0s
+
+running (1m22.9s), 059/065 VUs, 719 complete and 0 interrupted iterations
+compras_checkout     [  46% ] 019/025 VUs  1m22.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  46% ] 40/40 VUs    1m22.9s/3m00.0s
+
+running (1m23.9s), 063/065 VUs, 722 complete and 0 interrupted iterations
+compras_checkout     [  47% ] 023/025 VUs  1m23.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  47% ] 40/40 VUs    1m23.9s/3m00.0s
+
+running (1m24.9s), 060/065 VUs, 734 complete and 0 interrupted iterations
+compras_checkout     [  47% ] 020/025 VUs  1m24.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  47% ] 40/40 VUs    1m24.9s/3m00.0s
+
+running (1m25.9s), 060/065 VUs, 743 complete and 0 interrupted iterations
+compras_checkout     [  48% ] 020/025 VUs  1m25.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  48% ] 40/40 VUs    1m25.9s/3m00.0s
+
+running (1m26.9s), 061/065 VUs, 754 complete and 0 interrupted iterations
+compras_checkout     [  48% ] 021/025 VUs  1m26.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  48% ] 40/40 VUs    1m26.9s/3m00.0s
+
+running (1m27.9s), 061/065 VUs, 768 complete and 0 interrupted iterations
+compras_checkout     [  49% ] 021/025 VUs  1m27.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  49% ] 40/40 VUs    1m27.9s/3m00.0s
+
+running (1m28.9s), 060/065 VUs, 775 complete and 0 interrupted iterations
+compras_checkout     [  49% ] 020/025 VUs  1m28.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  49% ] 40/40 VUs    1m28.9s/3m00.0s
+
+running (1m29.9s), 062/065 VUs, 788 complete and 0 interrupted iterations
+compras_checkout     [  50% ] 022/025 VUs  1m29.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  50% ] 40/40 VUs    1m29.9s/3m00.0s
+
+running (1m30.9s), 059/065 VUs, 800 complete and 0 interrupted iterations
+compras_checkout     [  50% ] 019/025 VUs  1m30.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  50% ] 40/40 VUs    1m30.9s/3m00.0s
+
+running (1m31.9s), 059/065 VUs, 805 complete and 0 interrupted iterations
+compras_checkout     [  51% ] 019/025 VUs  1m31.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  51% ] 40/40 VUs    1m31.9s/3m00.0s
+
+running (1m32.9s), 060/065 VUs, 817 complete and 0 interrupted iterations
+compras_checkout     [  52% ] 020/025 VUs  1m32.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  52% ] 40/40 VUs    1m32.9s/3m00.0s
+
+running (1m33.9s), 060/065 VUs, 828 complete and 0 interrupted iterations
+compras_checkout     [  52% ] 020/025 VUs  1m33.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  52% ] 40/40 VUs    1m33.9s/3m00.0s
+
+running (1m34.9s), 059/065 VUs, 836 complete and 0 interrupted iterations
+compras_checkout     [  53% ] 019/025 VUs  1m34.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  53% ] 40/40 VUs    1m34.9s/3m00.0s
+
+running (1m35.9s), 061/065 VUs, 847 complete and 0 interrupted iterations
+compras_checkout     [  53% ] 021/025 VUs  1m35.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  53% ] 40/40 VUs    1m35.9s/3m00.0s
+
+running (1m36.9s), 059/065 VUs, 860 complete and 0 interrupted iterations
+compras_checkout     [  54% ] 019/025 VUs  1m36.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  54% ] 40/40 VUs    1m36.9s/3m00.0s
+
+running (1m37.9s), 060/065 VUs, 868 complete and 0 interrupted iterations
+compras_checkout     [  54% ] 020/025 VUs  1m37.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  54% ] 40/40 VUs    1m37.9s/3m00.0s
+
+running (1m38.9s), 061/065 VUs, 877 complete and 0 interrupted iterations
+compras_checkout     [  55% ] 021/025 VUs  1m38.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  55% ] 40/40 VUs    1m38.9s/3m00.0s
+
+running (1m39.9s), 061/065 VUs, 887 complete and 0 interrupted iterations
+compras_checkout     [  55% ] 021/025 VUs  1m39.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  55% ] 40/40 VUs    1m39.9s/3m00.0s
+
+running (1m40.9s), 063/065 VUs, 891 complete and 0 interrupted iterations
+compras_checkout     [  56% ] 023/025 VUs  1m40.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  56% ] 40/40 VUs    1m40.9s/3m00.0s
+
+running (1m41.9s), 061/065 VUs, 904 complete and 0 interrupted iterations
+compras_checkout     [  57% ] 021/025 VUs  1m41.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  57% ] 40/40 VUs    1m41.9s/3m00.0s
+
+running (1m42.9s), 063/065 VUs, 919 complete and 0 interrupted iterations
+compras_checkout     [  57% ] 023/025 VUs  1m42.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  57% ] 40/40 VUs    1m42.9s/3m00.0s
+
+running (1m43.9s), 062/065 VUs, 929 complete and 0 interrupted iterations
+compras_checkout     [  58% ] 022/025 VUs  1m43.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  58% ] 40/40 VUs    1m43.9s/3m00.0s
+
+running (1m44.9s), 064/065 VUs, 936 complete and 0 interrupted iterations
+compras_checkout     [  58% ] 024/025 VUs  1m44.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  58% ] 40/40 VUs    1m44.9s/3m00.0s
+
+running (1m45.9s), 061/065 VUs, 948 complete and 0 interrupted iterations
+compras_checkout     [  59% ] 021/025 VUs  1m45.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  59% ] 40/40 VUs    1m45.9s/3m00.0s
+
+running (1m46.9s), 060/065 VUs, 959 complete and 0 interrupted iterations
+compras_checkout     [  59% ] 020/025 VUs  1m46.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  59% ] 40/40 VUs    1m46.9s/3m00.0s
+
+running (1m47.9s), 059/065 VUs, 968 complete and 0 interrupted iterations
+compras_checkout     [  60% ] 019/025 VUs  1m47.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  60% ] 40/40 VUs    1m47.9s/3m00.0s
+
+running (1m48.9s), 060/065 VUs, 976 complete and 0 interrupted iterations
+compras_checkout     [  60% ] 020/025 VUs  1m48.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  60% ] 40/40 VUs    1m48.9s/3m00.0s
+
+running (1m49.9s), 060/065 VUs, 990 complete and 0 interrupted iterations
+compras_checkout     [  61% ] 020/025 VUs  1m49.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  61% ] 40/40 VUs    1m49.9s/3m00.0s
+
+running (1m50.9s), 061/065 VUs, 999 complete and 0 interrupted iterations
+compras_checkout     [  62% ] 021/025 VUs  1m50.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  62% ] 40/40 VUs    1m50.9s/3m00.0s
+
+running (1m51.9s), 059/065 VUs, 1012 complete and 0 interrupted iterations
+compras_checkout     [  62% ] 019/025 VUs  1m51.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  62% ] 40/40 VUs    1m51.9s/3m00.0s
+
+running (1m52.9s), 060/065 VUs, 1024 complete and 0 interrupted iterations
+compras_checkout     [  63% ] 020/025 VUs  1m52.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  63% ] 40/40 VUs    1m52.9s/3m00.0s
+
+running (1m53.9s), 060/065 VUs, 1031 complete and 0 interrupted iterations
+compras_checkout     [  63% ] 020/025 VUs  1m53.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  63% ] 40/40 VUs    1m53.9s/3m00.0s
+
+running (1m54.9s), 060/065 VUs, 1039 complete and 0 interrupted iterations
+compras_checkout     [  64% ] 020/025 VUs  1m54.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  64% ] 40/40 VUs    1m54.9s/3m00.0s
+
+running (1m55.9s), 059/065 VUs, 1054 complete and 0 interrupted iterations
+compras_checkout     [  64% ] 019/025 VUs  1m55.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  64% ] 40/40 VUs    1m55.9s/3m00.0s
+
+running (1m56.9s), 059/065 VUs, 1059 complete and 0 interrupted iterations
+compras_checkout     [  65% ] 019/025 VUs  1m56.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  65% ] 40/40 VUs    1m56.9s/3m00.0s
+
+running (1m57.9s), 059/065 VUs, 1072 complete and 0 interrupted iterations
+compras_checkout     [  65% ] 019/025 VUs  1m57.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  65% ] 40/40 VUs    1m57.9s/3m00.0s
+
+running (1m58.9s), 061/065 VUs, 1080 complete and 0 interrupted iterations
+compras_checkout     [  66% ] 021/025 VUs  1m58.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  66% ] 40/40 VUs    1m58.9s/3m00.0s
+
+running (1m59.9s), 063/065 VUs, 1088 complete and 0 interrupted iterations
+compras_checkout     [  67% ] 023/025 VUs  1m59.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  67% ] 40/40 VUs    1m59.9s/3m00.0s
+
+running (2m00.9s), 061/065 VUs, 1102 complete and 0 interrupted iterations
+compras_checkout     [  67% ] 021/025 VUs  2m00.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  67% ] 40/40 VUs    2m00.9s/3m00.0s
+
+running (2m01.9s), 059/065 VUs, 1114 complete and 0 interrupted iterations
+compras_checkout     [  68% ] 019/025 VUs  2m01.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  68% ] 40/40 VUs    2m01.9s/3m00.0s
+
+running (2m02.9s), 061/065 VUs, 1119 complete and 0 interrupted iterations
+compras_checkout     [  68% ] 021/025 VUs  2m02.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  68% ] 40/40 VUs    2m02.9s/3m00.0s
+
+running (2m03.9s), 061/065 VUs, 1130 complete and 0 interrupted iterations
+compras_checkout     [  69% ] 021/025 VUs  2m03.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  69% ] 40/40 VUs    2m03.9s/3m00.0s
+
+running (2m04.9s), 063/065 VUs, 1140 complete and 0 interrupted iterations
+compras_checkout     [  69% ] 023/025 VUs  2m04.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  69% ] 40/40 VUs    2m04.9s/3m00.0s
+
+running (2m05.9s), 062/065 VUs, 1150 complete and 0 interrupted iterations
+compras_checkout     [  70% ] 022/025 VUs  2m05.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  70% ] 40/40 VUs    2m05.9s/3m00.0s
+
+running (2m06.9s), 060/065 VUs, 1165 complete and 0 interrupted iterations
+compras_checkout     [  70% ] 020/025 VUs  2m06.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  70% ] 40/40 VUs    2m06.9s/3m00.0s
+
+running (2m07.9s), 061/065 VUs, 1170 complete and 0 interrupted iterations
+compras_checkout     [  71% ] 021/025 VUs  2m07.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  71% ] 40/40 VUs    2m07.9s/3m00.0s
+
+running (2m08.9s), 060/065 VUs, 1179 complete and 0 interrupted iterations
+compras_checkout     [  72% ] 020/025 VUs  2m08.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  72% ] 40/40 VUs    2m08.9s/3m00.0s
+
+running (2m09.9s), 058/065 VUs, 1189 complete and 0 interrupted iterations
+compras_checkout     [  72% ] 018/025 VUs  2m09.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  72% ] 40/40 VUs    2m09.9s/3m00.0s
+
+running (2m10.9s), 062/065 VUs, 1199 complete and 0 interrupted iterations
+compras_checkout     [  73% ] 022/025 VUs  2m10.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  73% ] 40/40 VUs    2m10.9s/3m00.0s
+
+running (2m11.9s), 060/065 VUs, 1210 complete and 0 interrupted iterations
+compras_checkout     [  73% ] 020/025 VUs  2m11.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  73% ] 40/40 VUs    2m11.9s/3m00.0s
+
+running (2m12.9s), 062/065 VUs, 1226 complete and 0 interrupted iterations
+compras_checkout     [  74% ] 022/025 VUs  2m12.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  74% ] 40/40 VUs    2m12.9s/3m00.0s
+
+running (2m13.9s), 061/065 VUs, 1236 complete and 0 interrupted iterations
+compras_checkout     [  74% ] 021/025 VUs  2m13.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  74% ] 40/40 VUs    2m13.9s/3m00.0s
+
+running (2m14.9s), 061/065 VUs, 1243 complete and 0 interrupted iterations
+compras_checkout     [  75% ] 021/025 VUs  2m14.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  75% ] 40/40 VUs    2m14.9s/3m00.0s
+
+running (2m15.9s), 063/065 VUs, 1248 complete and 0 interrupted iterations
+compras_checkout     [  75% ] 023/025 VUs  2m15.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  75% ] 40/40 VUs    2m15.9s/3m00.0s
+
+running (2m16.9s), 060/065 VUs, 1256 complete and 0 interrupted iterations
+compras_checkout     [  76% ] 020/025 VUs  2m16.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  76% ] 40/40 VUs    2m16.9s/3m00.0s
+
+running (2m17.9s), 062/065 VUs, 1267 complete and 0 interrupted iterations
+compras_checkout     [  77% ] 022/025 VUs  2m17.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  77% ] 40/40 VUs    2m17.9s/3m00.0s
+
+running (2m18.9s), 060/065 VUs, 1280 complete and 0 interrupted iterations
+compras_checkout     [  77% ] 020/025 VUs  2m18.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  77% ] 40/40 VUs    2m18.9s/3m00.0s
+
+running (2m19.9s), 061/065 VUs, 1287 complete and 0 interrupted iterations
+compras_checkout     [  78% ] 021/025 VUs  2m19.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  78% ] 40/40 VUs    2m19.9s/3m00.0s
+
+running (2m20.9s), 060/065 VUs, 1297 complete and 0 interrupted iterations
+compras_checkout     [  78% ] 020/025 VUs  2m20.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  78% ] 40/40 VUs    2m20.9s/3m00.0s
+
+running (2m21.9s), 062/065 VUs, 1316 complete and 0 interrupted iterations
+compras_checkout     [  79% ] 022/025 VUs  2m21.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  79% ] 40/40 VUs    2m21.9s/3m00.0s
+
+running (2m22.9s), 063/065 VUs, 1322 complete and 0 interrupted iterations
+compras_checkout     [  79% ] 023/025 VUs  2m22.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  79% ] 40/40 VUs    2m22.9s/3m00.0s
+
+running (2m23.9s), 060/065 VUs, 1332 complete and 0 interrupted iterations
+compras_checkout     [  80% ] 020/025 VUs  2m23.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  80% ] 40/40 VUs    2m23.9s/3m00.0s
+
+running (2m24.9s), 059/065 VUs, 1347 complete and 0 interrupted iterations
+compras_checkout     [  80% ] 019/025 VUs  2m24.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  80% ] 40/40 VUs    2m24.9s/3m00.0s
+
+running (2m25.9s), 060/065 VUs, 1352 complete and 0 interrupted iterations
+compras_checkout     [  81% ] 020/025 VUs  2m25.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  81% ] 40/40 VUs    2m25.9s/3m00.0s
+
+running (2m26.9s), 059/065 VUs, 1362 complete and 0 interrupted iterations
+compras_checkout     [  82% ] 019/025 VUs  2m26.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  82% ] 40/40 VUs    2m26.9s/3m00.0s
+
+running (2m27.9s), 059/065 VUs, 1368 complete and 0 interrupted iterations
+compras_checkout     [  82% ] 019/025 VUs  2m27.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  82% ] 40/40 VUs    2m27.9s/3m00.0s
+
+running (2m28.9s), 062/065 VUs, 1378 complete and 0 interrupted iterations
+compras_checkout     [  83% ] 022/025 VUs  2m28.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  83% ] 40/40 VUs    2m28.9s/3m00.0s
+
+running (2m29.9s), 060/065 VUs, 1391 complete and 0 interrupted iterations
+compras_checkout     [  83% ] 020/025 VUs  2m29.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  83% ] 40/40 VUs    2m29.9s/3m00.0s
+
+running (2m30.9s), 061/065 VUs, 1400 complete and 0 interrupted iterations
+compras_checkout     [  84% ] 021/025 VUs  2m30.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  84% ] 40/40 VUs    2m30.9s/3m00.0s
+
+running (2m31.9s), 061/065 VUs, 1420 complete and 0 interrupted iterations
+compras_checkout     [  84% ] 022/025 VUs  2m31.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  84% ] 39/40 VUs    2m31.9s/3m00.0s
+
+running (2m32.9s), 060/065 VUs, 1426 complete and 0 interrupted iterations
+compras_checkout     [  85% ] 021/025 VUs  2m32.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  85% ] 39/40 VUs    2m32.9s/3m00.0s
+
+running (2m33.9s), 058/065 VUs, 1434 complete and 0 interrupted iterations
+compras_checkout     [  85% ] 019/025 VUs  2m33.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  85% ] 39/40 VUs    2m33.9s/3m00.0s
+
+running (2m34.9s), 059/065 VUs, 1443 complete and 0 interrupted iterations
+compras_checkout     [  86% ] 020/025 VUs  2m34.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  86% ] 39/40 VUs    2m34.9s/3m00.0s
+
+running (2m35.9s), 057/065 VUs, 1451 complete and 0 interrupted iterations
+compras_checkout     [  87% ] 018/025 VUs  2m35.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  87% ] 39/40 VUs    2m35.9s/3m00.0s
+
+running (2m36.9s), 058/065 VUs, 1457 complete and 0 interrupted iterations
+compras_checkout     [  87% ] 021/025 VUs  2m36.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  87% ] 37/40 VUs    2m36.9s/3m00.0s
+
+running (2m37.9s), 053/065 VUs, 1473 complete and 0 interrupted iterations
+compras_checkout     [  88% ] 019/025 VUs  2m37.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  88% ] 34/40 VUs    2m37.9s/3m00.0s
+
+running (2m38.9s), 051/065 VUs, 1485 complete and 0 interrupted iterations
+compras_checkout     [  88% ] 018/025 VUs  2m38.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  88% ] 33/40 VUs    2m38.9s/3m00.0s
+
+running (2m39.9s), 054/065 VUs, 1489 complete and 0 interrupted iterations
+compras_checkout     [  89% ] 021/025 VUs  2m39.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  89% ] 33/40 VUs    2m39.9s/3m00.0s
+
+running (2m40.9s), 051/065 VUs, 1502 complete and 0 interrupted iterations
+compras_checkout     [  89% ] 021/025 VUs  2m40.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  89% ] 30/40 VUs    2m40.9s/3m00.0s
+
+running (2m41.9s), 049/065 VUs, 1515 complete and 0 interrupted iterations
+compras_checkout     [  90% ] 020/025 VUs  2m41.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  90% ] 29/40 VUs    2m41.9s/3m00.0s
+
+running (2m42.9s), 050/065 VUs, 1521 complete and 0 interrupted iterations
+compras_checkout     [  90% ] 022/025 VUs  2m42.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  90% ] 28/40 VUs    2m42.9s/3m00.0s
+
+running (2m43.9s), 049/065 VUs, 1530 complete and 0 interrupted iterations
+compras_checkout     [  91% ] 021/025 VUs  2m43.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  91% ] 28/40 VUs    2m43.9s/3m00.0s
+
+running (2m44.9s), 046/065 VUs, 1541 complete and 0 interrupted iterations
+compras_checkout     [  92% ] 021/025 VUs  2m44.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  92% ] 25/40 VUs    2m44.9s/3m00.0s
+
+running (2m45.9s), 045/065 VUs, 1549 complete and 0 interrupted iterations
+compras_checkout     [  92% ] 022/025 VUs  2m45.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  92% ] 23/40 VUs    2m45.9s/3m00.0s
+
+running (2m46.9s), 043/065 VUs, 1558 complete and 0 interrupted iterations
+compras_checkout     [  93% ] 020/025 VUs  2m46.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  93% ] 23/40 VUs    2m46.9s/3m00.0s
+
+running (2m47.9s), 043/065 VUs, 1565 complete and 0 interrupted iterations
+compras_checkout     [  93% ] 022/025 VUs  2m47.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  93% ] 21/40 VUs    2m47.9s/3m00.0s
+
+running (2m48.9s), 040/065 VUs, 1578 complete and 0 interrupted iterations
+compras_checkout     [  94% ] 022/025 VUs  2m48.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  94% ] 18/40 VUs    2m48.9s/3m00.0s
+
+running (2m49.9s), 039/065 VUs, 1584 complete and 0 interrupted iterations
+compras_checkout     [  94% ] 022/025 VUs  2m49.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  94% ] 17/40 VUs    2m49.9s/3m00.0s
+
+running (2m50.9s), 039/065 VUs, 1594 complete and 0 interrupted iterations
+compras_checkout     [  95% ] 022/025 VUs  2m50.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  95% ] 17/40 VUs    2m50.9s/3m00.0s
+
+running (2m51.9s), 038/065 VUs, 1600 complete and 0 interrupted iterations
+compras_checkout     [  95% ] 023/025 VUs  2m51.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  95% ] 15/40 VUs    2m51.9s/3m00.0s
+
+running (2m52.9s), 035/065 VUs, 1610 complete and 0 interrupted iterations
+compras_checkout     [  96% ] 020/025 VUs  2m52.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  96% ] 15/40 VUs    2m52.9s/3m00.0s
+
+running (2m53.9s), 036/065 VUs, 1614 complete and 0 interrupted iterations
+compras_checkout     [  97% ] 021/025 VUs  2m53.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  97% ] 15/40 VUs    2m53.9s/3m00.0s
+
+running (2m54.9s), 033/065 VUs, 1624 complete and 0 interrupted iterations
+compras_checkout     [  97% ] 022/025 VUs  2m54.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  97% ] 11/40 VUs    2m54.9s/3m00.0s
+
+running (2m55.9s), 030/065 VUs, 1633 complete and 0 interrupted iterations
+compras_checkout     [  98% ] 020/025 VUs  2m55.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  98% ] 10/40 VUs    2m55.9s/3m00.0s
+
+running (2m56.9s), 030/065 VUs, 1639 complete and 0 interrupted iterations
+compras_checkout     [  98% ] 022/025 VUs  2m56.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  98% ] 08/40 VUs    2m56.9s/3m00.0s
+
+running (2m57.9s), 030/065 VUs, 1646 complete and 0 interrupted iterations
+compras_checkout     [  99% ] 022/025 VUs  2m57.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  99% ] 08/40 VUs    2m57.9s/3m00.0s
+
+running (2m58.9s), 026/065 VUs, 1655 complete and 0 interrupted iterations
+compras_checkout     [  99% ] 019/025 VUs  2m58.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [  99% ] 07/40 VUs    2m58.9s/3m00.0s
+
+running (2m59.9s), 026/065 VUs, 1660 complete and 0 interrupted iterations
+compras_checkout     [ 100% ] 020/025 VUs  2m59.9s/3m0s  5.00 iters/s
+navegacao_catalogo   [ 100% ] 06/40 VUs    2m59.9s/3m00.0s
+
+running (3m00.9s), 021/065 VUs, 1666 complete and 0 interrupted iterations
+compras_checkout   ↓ [ 100% ] 020/025 VUs  3m0s  5.00 iters/s
+navegacao_catalogo ↓ [ 100% ] 06/40 VUs    3m0s 
+
+running (3m01.9s), 012/065 VUs, 1675 complete and 0 interrupted iterations
+compras_checkout   ↓ [ 100% ] 020/025 VUs  3m0s  5.00 iters/s
+navegacao_catalogo ↓ [ 100% ] 06/40 VUs    3m0s 
+
+running (3m02.9s), 008/065 VUs, 1679 complete and 0 interrupted iterations
+compras_checkout   ↓ [ 100% ] 020/025 VUs  3m0s  5.00 iters/s
+navegacao_catalogo ↓ [ 100% ] 06/40 VUs    3m0s 
+
+running (3m03.9s), 003/065 VUs, 1684 complete and 0 interrupted iterations
+compras_checkout   ↓ [ 100% ] 020/025 VUs  3m0s  5.00 iters/s
+navegacao_catalogo ↓ [ 100% ] 06/40 VUs    3m0s 
+
+
+  █ THRESHOLDS 
+
+    checkout_duration
+    ✓ 'p(95)<3000' p(95)=137.02ms
+
+    checks
+    ✗ 'rate>0.95' rate=90.34%
+
+    http_req_duration
+    ✓ 'avg<400' avg=142.55ms
+
+      {name:GET /auth/me}
+      ✓ 'avg<400' avg=2.88ms
+
+      {name:GET /cart}
+      ✓ 'avg<400' avg=3.07ms
+
+      {name:GET /categories}
+      ✓ 'avg<400' avg=2.75ms
+
+      {name:GET /orders}
+      ✓ 'avg<400' avg=53.68ms
+
+      {name:GET /orders/:id}
+      ✓ 'avg<400' avg=1.41ms
+
+      {name:GET /products}
+      ✗ 'avg<400' avg=529.81ms
+
+      {name:GET /products/:id}
+      ✓ 'avg<400' avg=2.52ms
+
+      {name:GET /products/:id/stock}
+      ✓ 'avg<400' avg=1.11ms
+
+      {name:GET /search/products}
+      ✗ 'avg<400' avg=1.11s
+
+      {name:GET /status}
+      ✓ 'avg<400' avg=8.45ms
+
+      {name:POST /auth/login}
+      ✓ 'avg<400' avg=21.51ms
+
+      {name:POST /auth/register}
+      ✓ 'avg<400' avg=23.5ms
+
+      {name:POST /cart/items}
+      ✓ 'avg<400' avg=3.11ms
+
+      {name:POST /categories}
+      ✓ 'avg<400' avg=2.04ms
+
+      {name:POST /orders}
+      ✓ 'avg<400' avg=55.58ms
+
+      {name:POST /products}
+      ✓ 'avg<400' avg=1.66ms
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=9.65%
+
+      {name:GET /auth/me}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /cart}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /categories}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /orders}
+      ✗ 'rate<0.01' rate=24.90%
+
+      {name:GET /orders/:id}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /products}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /products/:id}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /products/:id/stock}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /search/products}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /status}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /auth/login}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /auth/register}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /cart/items}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /categories}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /orders}
+      ✗ 'rate<0.01' rate=87.72%
+
+      {name:POST /products}
+      ✓ 'rate<0.01' rate=0.00%
+
+    order_success_rate
+    ✗ 'rate>0.99' rate=12.27%
+
+    slo_latency_breach
+    ✗ 'rate<0.05' rate=8.46%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 20358  110.416238/s
+    checks_succeeded...: 90.34% 18392 out of 20358
+    checks_failed......: 9.65%  1966 out of 20358
+
+    ✓ setup: API disponível
+    ✓ login: status 200
+    ✓ login: token JWT retornado
+    ✓ criar categoria: status 201
+    ✓ criar produto: status 201
+    ✓ criar produto: nome único persistido
+    ✓ cadastro: status 201
+    ✓ cadastro: e-mail retornado igual ao enviado
+    ✓ carrinho add: status 201
+    ✓ carrinho add: produto está no carrinho
+    ✓ categorias: status 200
+    ✓ categorias: lista não vazia
+    ✓ carrinho: status 200
+    ✓ carrinho: possui itens
+    ✓ produtos: status 200
+    ✓ produtos: retorno paginado
+    ✗ pedido: status 201
+      ↳  12% — ✓ 110 / ✗ 786
+    ✗ pedido: criado com status PENDING
+      ↳  12% — ✓ 110 / ✗ 786
+    ✓ detalhe pedido: status 200
+    ✓ detalhe pedido: id correto
+    ✓ detalhe produto: status 200
+    ✓ detalhe produto: id correto
+    ✓ estoque: status 200
+    ✓ estoque: valor numérico
+    ✓ busca: status 200
+    ✓ busca: retornou itens
+    ✓ auth/me: status 200
+    ✓ auth/me: token pertence ao usuário logado
+    ✗ pedidos: status 200
+      ↳  75% — ✓ 594 / ✗ 197
+    ✗ pedidos: retorna lista
+      ↳  75% — ✓ 594 / ✗ 197
+
+    CUSTOM
+    app_errors_5xx.......................: 983    5.331524/s
+    browse_journey_duration..............: avg=1.71s    min=167.81ms med=2.26s    max=2.91s    p(90)=2.88s    p(95)=2.89s   
+    checkout_duration....................: avg=111.83ms min=89.52ms  med=109.64ms max=172.59ms p(90)=131.22ms p(95)=137.02ms
+    order_success_rate...................: 12.27% 110 out of 896
+    orders_created.......................: 110    0.59661/s
+    slo_latency_breach...................: 8.46%  862 out of 10180
+    users_registered.....................: 896    4.85966/s
+
+    HTTP
+    http_req_duration....................: avg=142.55ms min=138.11µs med=17.32ms  max=2.04s    p(90)=201.52ms p(95)=808.75ms
+      { expected_response:true }.........: avg=151.9ms  min=138.11µs med=8.97ms   max=2.04s    p(90)=211.98ms p(95)=817.23ms
+      { name:GET /auth/me }..............: avg=2.88ms   min=379.08µs med=799.31µs max=30.26ms  p(90)=11.14ms  p(95)=15.59ms 
+      { name:GET /cart }.................: avg=3.07ms   min=385.73µs med=835.1µs  max=33.54ms  p(90)=12.13ms  p(95)=16.99ms 
+      { name:GET /categories }...........: avg=2.75ms   min=242.61µs med=562.11µs max=35.68ms  p(90)=11.72ms  p(95)=16.63ms 
+      { name:GET /orders }...............: avg=53.68ms  min=49.8ms   med=51.16ms  max=79.62ms  p(90)=64.11ms  p(95)=68.57ms 
+      { name:GET /orders/:id }...........: avg=1.41ms   min=389.22µs med=776.02µs max=23.63ms  p(90)=1.26ms   p(95)=1.68ms  
+      { name:GET /products }.............: avg=529.81ms min=51.7ms   med=800.46ms max=834.39ms p(90)=808.2ms  p(95)=815.04ms
+      { name:GET /products/:id }.........: avg=2.52ms   min=271.69µs med=565.53µs max=31.61ms  p(90)=9.6ms    p(95)=15.89ms 
+      { name:GET /products/:id/stock }...: avg=1.11ms   min=138.11µs med=405.98µs max=25.06ms  p(90)=740.48µs p(95)=1.44ms  
+      { name:GET /search/products }......: avg=1.11s    min=50.06ms  med=2s       max=2.04s    p(90)=2s       p(95)=2.01s   
+      { name:GET /status }...............: avg=8.45ms   min=8.45ms   med=8.45ms   max=8.45ms   p(90)=8.45ms   p(95)=8.45ms  
+      { name:POST /auth/login }..........: avg=21.51ms  min=2.1ms    med=20.69ms  max=56.17ms  p(90)=29.85ms  p(95)=35.75ms 
+      { name:POST /auth/register }.......: avg=23.5ms   min=15.91ms  med=21.16ms  max=61.95ms  p(90)=36.63ms  p(95)=41.12ms 
+      { name:POST /cart/items }..........: avg=3.11ms   min=623.59µs med=1.12ms   max=34.24ms  p(90)=10.58ms  p(95)=16.66ms 
+      { name:POST /categories }..........: avg=2.04ms   min=2.04ms   med=2.04ms   max=2.04ms   p(90)=2.04ms   p(95)=2.04ms  
+      { name:POST /orders }..............: avg=55.58ms  min=50.13ms  med=51.71ms  max=83.33ms  p(90)=67.32ms  p(95)=70.05ms 
+      { name:POST /products }............: avg=1.66ms   min=862.71µs med=1.21ms   max=6.25ms   p(90)=1.8ms    p(95)=4.02ms  
+    http_req_failed......................: 9.65%  983 out of 10180
+      { name:GET /auth/me }..............: 0.00%  0 out of 791
+      { name:GET /cart }.................: 0.00%  0 out of 896
+      { name:GET /categories }...........: 0.00%  0 out of 791
+      { name:GET /orders }...............: 24.90% 197 out of 791
+      { name:GET /orders/:id }...........: 0.00%  0 out of 110
+      { name:GET /products }.............: 0.00%  0 out of 791
+      { name:GET /products/:id }.........: 0.00%  0 out of 791
+      { name:GET /products/:id/stock }...: 0.00%  0 out of 791
+      { name:GET /search/products }......: 0.00%  0 out of 791
+      { name:GET /status }...............: 0.00%  0 out of 1
+      { name:POST /auth/login }..........: 0.00%  0 out of 937
+      { name:POST /auth/register }.......: 0.00%  0 out of 896
+      { name:POST /cart/items }..........: 0.00%  0 out of 896
+      { name:POST /categories }..........: 0.00%  0 out of 1
+      { name:POST /orders }..............: 87.72% 786 out of 896
+      { name:POST /products }............: 0.00%  0 out of 10
+    http_reqs............................: 10180  55.213543/s
+
+    EXECUTION
+    dropped_iterations...................: 5      0.027119/s
+    iteration_duration...................: avg=5.82s    min=2.45s    med=5s       max=10.94s   p(90)=9.01s    p(95)=9.38s   
+    iterations...........................: 1687   9.149828/s
+    vus..................................: 3      min=3            max=64
+    vus_max..............................: 65     min=60           max=65
+
+    NETWORK
+    data_received........................: 8.7 MB 47 kB/s
+    data_sent............................: 2.3 MB 12 kB/s
+
+
+
+
+running (3m04.4s), 000/065 VUs, 1687 complete and 0 interrupted iterations
+compras_checkout   ✓ [ 100% ] 000/025 VUs  3m0s  5.00 iters/s
+navegacao_catalogo ✓ [ 100% ] 00/40 VUs    3m0s 
+time="2026-12-13T19:55:22-03:00" level=error msg="thresholds on metrics 'checks, http_req_duration{name:GET /products}, http_req_duration{name:GET /search/products}, http_req_failed, http_req_failed{name:GET /orders}, http_req_failed{name:POST /orders}, order_success_rate, slo_latency_breach' have been crossed"

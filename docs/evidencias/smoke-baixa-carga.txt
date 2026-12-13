@@ -1,0 +1,258 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: test/k6/tests/ecommerce-load.test.js
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 2 max VUs, 10m30s max duration (incl. graceful stop):
+              * smoke_checkout: 1 iterations for each of 1 VUs (maxDuration: 10m0s, exec: checkout, gracefulStop: 30s)
+              * smoke_navegacao: 1 iterations for each of 1 VUs (maxDuration: 10m0s, exec: browseCatalog, gracefulStop: 30s)
+
+time="2026-12-13T19:56:35-03:00" level=info msg="[setup] categoria 52 e 10 produtos criados: 5011, 5012, 5013, 5014, 5015, 5016, 5017, 5018, 5019, 5020" source=console
+
+running (00m01.0s), 2/2 VUs, 0 complete and 0 interrupted iterations
+smoke_checkout    [   0% ] 1 VUs  00m01.0s/10m0s  0/1 iters, 1 per VU
+smoke_navegacao   [   0% ] 1 VUs  00m01.0s/10m0s  0/1 iters, 1 per VU
+
+running (00m02.0s), 2/2 VUs, 0 complete and 0 interrupted iterations
+smoke_checkout    [   0% ] 1 VUs  00m02.0s/10m0s  0/1 iters, 1 per VU
+smoke_navegacao   [   0% ] 1 VUs  00m02.0s/10m0s  0/1 iters, 1 per VU
+
+running (00m03.0s), 2/2 VUs, 0 complete and 0 interrupted iterations
+smoke_checkout    [   0% ] 1 VUs  00m03.0s/10m0s  0/1 iters, 1 per VU
+smoke_navegacao   [   0% ] 1 VUs  00m03.0s/10m0s  0/1 iters, 1 per VU
+
+running (00m04.0s), 2/2 VUs, 0 complete and 0 interrupted iterations
+smoke_checkout    [   0% ] 1 VUs  00m04.0s/10m0s  0/1 iters, 1 per VU
+smoke_navegacao   [   0% ] 1 VUs  00m04.0s/10m0s  0/1 iters, 1 per VU
+
+running (00m05.0s), 1/2 VUs, 1 complete and 0 interrupted iterations
+smoke_checkout  ✓ [ 100% ] 1 VUs  00m04.0s/10m0s  1/1 iters, 1 per VU
+smoke_navegacao   [   0% ] 1 VUs  00m05.0s/10m0s  0/1 iters, 1 per VU
+
+running (00m06.0s), 1/2 VUs, 1 complete and 0 interrupted iterations
+smoke_checkout  ✓ [ 100% ] 1 VUs  00m04.0s/10m0s  1/1 iters, 1 per VU
+smoke_navegacao   [   0% ] 1 VUs  00m06.0s/10m0s  0/1 iters, 1 per VU
+
+
+  █ THRESHOLDS 
+
+    checkout_duration
+    ✓ 'p(95)<3000' p(95)=108.56ms
+
+    checks
+    ✓ 'rate>0.95' rate=100.00%
+
+    http_req_duration
+    ✓ 'avg<400' avg=10.23ms
+
+      {name:GET /auth/me}
+      ✓ 'avg<400' avg=985.89µs
+
+      {name:GET /cart}
+      ✓ 'avg<400' avg=1.2ms
+
+      {name:GET /categories}
+      ✓ 'avg<400' avg=763.75µs
+
+      {name:GET /orders}
+      ✓ 'avg<400' avg=51.64ms
+
+      {name:GET /orders/:id}
+      ✓ 'avg<400' avg=1.07ms
+
+      {name:GET /products}
+      ✓ 'avg<400' avg=51.48ms
+
+      {name:GET /products/:id}
+      ✓ 'avg<400' avg=776.48µs
+
+      {name:GET /products/:id/stock}
+      ✓ 'avg<400' avg=460.23µs
+
+      {name:GET /search/products}
+      ✓ 'avg<400' avg=51.36ms
+
+      {name:GET /status}
+      ✓ 'avg<400' avg=1.55ms
+
+      {name:POST /auth/login}
+      ✓ 'avg<400' avg=8.76ms
+
+      {name:POST /auth/register}
+      ✓ 'avg<400' avg=26.76ms
+
+      {name:POST /cart/items}
+      ✓ 'avg<400' avg=1.15ms
+
+      {name:POST /categories}
+      ✓ 'avg<400' avg=1ms
+
+      {name:POST /orders}
+      ✓ 'avg<400' avg=51.94ms
+
+      {name:POST /products}
+      ✓ 'avg<400' avg=799.96µs
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /auth/me}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /cart}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /categories}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /orders}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /orders/:id}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /products}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /products/:id}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /products/:id/stock}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /search/products}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /status}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /auth/login}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /auth/register}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /cart/items}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /categories}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /orders}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /products}
+      ✓ 'rate<0.01' rate=0.00%
+
+    order_success_rate
+    ✓ 'rate>0.99' rate=100.00%
+
+    slo_latency_breach
+    ✓ 'rate<0.05' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 52      8.461737/s
+    checks_succeeded...: 100.00% 52 out of 52
+    checks_failed......: 0.00%   0 out of 52
+
+    ✓ setup: API disponível
+    ✓ login: status 200
+    ✓ login: token JWT retornado
+    ✓ criar categoria: status 201
+    ✓ criar produto: status 201
+    ✓ criar produto: nome único persistido
+    ✓ cadastro: status 201
+    ✓ cadastro: e-mail retornado igual ao enviado
+    ✓ categorias: status 200
+    ✓ categorias: lista não vazia
+    ✓ produtos: status 200
+    ✓ produtos: retorno paginado
+    ✓ carrinho add: status 201
+    ✓ carrinho add: produto está no carrinho
+    ✓ detalhe produto: status 200
+    ✓ detalhe produto: id correto
+    ✓ estoque: status 200
+    ✓ estoque: valor numérico
+    ✓ carrinho: status 200
+    ✓ carrinho: possui itens
+    ✓ busca: status 200
+    ✓ busca: retornou itens
+    ✓ pedido: status 201
+    ✓ pedido: criado com status PENDING
+    ✓ detalhe pedido: status 200
+    ✓ detalhe pedido: id correto
+    ✓ auth/me: status 200
+    ✓ auth/me: token pertence ao usuário logado
+    ✓ pedidos: status 200
+    ✓ pedidos: retorna lista
+
+    CUSTOM
+    browse_journey_duration..............: avg=166.75ms min=166.75ms med=166.75ms max=166.75ms p(90)=166.75ms p(95)=166.75ms
+    checkout_duration....................: avg=108.56ms min=108.56ms med=108.56ms max=108.56ms p(90)=108.56ms p(95)=108.56ms
+    order_success_rate...................: 100.00% 1 out of 1
+    orders_created.......................: 1       0.162726/s
+    slo_latency_breach...................: 0.00%   0 out of 27
+    users_registered.....................: 1       0.162726/s
+
+    HTTP
+    http_req_duration....................: avg=10.23ms  min=460.23µs med=985.89µs max=51.94ms  p(90)=51.41ms  p(95)=51.59ms 
+      { expected_response:true }.........: avg=10.23ms  min=460.23µs med=985.89µs max=51.94ms  p(90)=51.41ms  p(95)=51.59ms 
+      { name:GET /auth/me }..............: avg=985.89µs min=985.89µs med=985.89µs max=985.89µs p(90)=985.89µs p(95)=985.89µs
+      { name:GET /cart }.................: avg=1.2ms    min=1.2ms    med=1.2ms    max=1.2ms    p(90)=1.2ms    p(95)=1.2ms   
+      { name:GET /categories }...........: avg=763.75µs min=763.75µs med=763.75µs max=763.75µs p(90)=763.75µs p(95)=763.75µs
+      { name:GET /orders }...............: avg=51.64ms  min=51.64ms  med=51.64ms  max=51.64ms  p(90)=51.64ms  p(95)=51.64ms 
+      { name:GET /orders/:id }...........: avg=1.07ms   min=1.07ms   med=1.07ms   max=1.07ms   p(90)=1.07ms   p(95)=1.07ms  
+      { name:GET /products }.............: avg=51.48ms  min=51.48ms  med=51.48ms  max=51.48ms  p(90)=51.48ms  p(95)=51.48ms 
+      { name:GET /products/:id }.........: avg=776.48µs min=776.48µs med=776.48µs max=776.48µs p(90)=776.48µs p(95)=776.48µs
+      { name:GET /products/:id/stock }...: avg=460.23µs min=460.23µs med=460.23µs max=460.23µs p(90)=460.23µs p(95)=460.23µs
+      { name:GET /search/products }......: avg=51.36ms  min=51.36ms  med=51.36ms  max=51.36ms  p(90)=51.36ms  p(95)=51.36ms 
+      { name:GET /status }...............: avg=1.55ms   min=1.55ms   med=1.55ms   max=1.55ms   p(90)=1.55ms   p(95)=1.55ms  
+      { name:POST /auth/login }..........: avg=8.76ms   min=2.67ms   med=2.92ms   max=20.69ms  p(90)=17.13ms  p(95)=18.91ms 
+      { name:POST /auth/register }.......: avg=26.76ms  min=26.76ms  med=26.76ms  max=26.76ms  p(90)=26.76ms  p(95)=26.76ms 
+      { name:POST /cart/items }..........: avg=1.15ms   min=1.15ms   med=1.15ms   max=1.15ms   p(90)=1.15ms   p(95)=1.15ms  
+      { name:POST /categories }..........: avg=1ms      min=1ms      med=1ms      max=1ms      p(90)=1ms      p(95)=1ms     
+      { name:POST /orders }..............: avg=51.94ms  min=51.94ms  med=51.94ms  max=51.94ms  p(90)=51.94ms  p(95)=51.94ms 
+      { name:POST /products }............: avg=799.96µs min=675.85µs med=785.43µs max=959.53µs p(90)=899.12µs p(95)=929.33µs
+    http_req_failed......................: 0.00%   0 out of 27
+      { name:GET /auth/me }..............: 0.00%   0 out of 1
+      { name:GET /cart }.................: 0.00%   0 out of 1
+      { name:GET /categories }...........: 0.00%   0 out of 1
+      { name:GET /orders }...............: 0.00%   0 out of 1
+      { name:GET /orders/:id }...........: 0.00%   0 out of 1
+      { name:GET /products }.............: 0.00%   0 out of 1
+      { name:GET /products/:id }.........: 0.00%   0 out of 1
+      { name:GET /products/:id/stock }...: 0.00%   0 out of 1
+      { name:GET /search/products }......: 0.00%   0 out of 1
+      { name:GET /status }...............: 0.00%   0 out of 1
+      { name:POST /auth/login }..........: 0.00%   0 out of 3
+      { name:POST /auth/register }.......: 0.00%   0 out of 1
+      { name:POST /cart/items }..........: 0.00%   0 out of 1
+      { name:POST /categories }..........: 0.00%   0 out of 1
+      { name:POST /orders }..............: 0.00%   0 out of 1
+      { name:POST /products }............: 0.00%   0 out of 10
+    http_reqs............................: 27      4.393594/s
+
+    EXECUTION
+    iteration_duration...................: avg=5.05s    min=3.98s    med=5.05s    max=6.12s    p(90)=5.9s     p(95)=6.01s   
+    iterations...........................: 2       0.325451/s
+    vus..................................: 1       min=1       max=2
+    vus_max..............................: 2       min=2       max=2
+
+    NETWORK
+    data_received........................: 17 kB   2.8 kB/s
+    data_sent............................: 8.3 kB  1.4 kB/s
+
+
+
+
+running (00m06.1s), 0/2 VUs, 2 complete and 0 interrupted iterations
+smoke_checkout  ✓ [ 100% ] 1 VUs  00m04.0s/10m0s  1/1 iters, 1 per VU
+smoke_navegacao ✓ [ 100% ] 1 VUs  00m06.1s/10m0s  1/1 iters, 1 per VU
