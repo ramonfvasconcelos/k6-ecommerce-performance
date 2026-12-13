@@ -362,4 +362,4 @@ Os erros são **erros da aplicação** (`503 Falha temporária ao processar a so
 cada compra usa um usuário recém-criado (carrinho exclusivo) e produtos com estoque alto. No smoke test,
 com baixa carga, todos os endpoints passam com 0% de erro.
 
-A análise completa, com gráficos, requests, prints do dashboard e causa raiz, está em [`docs/evidencias/RELATORIO-EVIDENCIAS.md`](docs/evidencias/RELATORIO-EVIDENCIAS.md).
+A análise completa, com gráficos, requests, prints do dashboard e causa raiz, está em [`docs/evidencias/RELATORIO-EVIDENCIAS.md`](docs/evidencias/RELATORIO-EVIDENCIAS.md) (também em [PDF](docs/evidencias/RELATORIO-EVIDENCIAS.pdf)).
